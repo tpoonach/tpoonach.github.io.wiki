@@ -1,6 +1,6 @@
 # Ideas to think about
 
-* Distributed system across partially disconnected multi world network
+* Widely distributed system across partially disconnected multi world network with a state that is not consistent in all places at the same time. Limited bandwidth and connectivity issues require priortization and value assignment to data operations.
 * Decentralized system with no single point of failure
 * Peer to Peer networking and other distribution models, usage of other systems as needed.
 * People donating work and resources to created shared projects but also gaining of value.
