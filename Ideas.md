@@ -2,11 +2,13 @@
 
 * Distributed system across partially disconnected multi world network
 * Decentralized system with no single point of failure
-* Peer to Peer networking and other distribution models of data, usage of other systems
-* People donating work to created a shared work
-* People helping out to reach a common goal
-* Open Knowledge creates a shared stake
-* Individuals create own private value
+* Peer to Peer networking and other distribution models, usage of other systems as needed.
+* People donating work and resources to created shared projects but also gaining of value.
+* People sponsoring resources to reach a goal
+* Common well documented rules governing resources
+* People helping out to reach a common goal as they have time
+* Open and share knowledge creates a shared stake
+* Individuals can create own private resources or choose to share them
 * Proof of X, where X = Asset, Stake, Work, Value, Correct, Secure
 * Public Content under creative commons license or compatible
 * Public Database under open knowledge database license or compatible
@@ -17,3 +19,7 @@
 * Spam and Fraud resistant via exclusion of spammers
 * Rewarding the curation of valuable content
 * Take the best from existing systems
+* Higher Quality via review and reward system
+* Multi resource exchange that supports Human Work, Food and Goods, Computing Resources and also Tokens and crypto currencies
+* Development of Human Consciousness, Enhanced Learning and Knowledge Sharing
+* Highly understandable labels that are connected to items which are rewarded
