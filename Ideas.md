@@ -14,7 +14,7 @@
 * Public Database under open knowledge database license or compatible
 * Usage of other existing systems for transport and other networking 
 * Privacy respecting to thwart censorship
-* Usage of encrypted identities as opaque
+* Usage of encrypted identities as opaque addresses
 * Collecting simple feedback from people and also votes
 * Spam and Fraud resistant via exclusion of spammers
 * Rewarding the curation of valuable content
