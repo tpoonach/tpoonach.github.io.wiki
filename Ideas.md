@@ -8,6 +8,7 @@
 ### Existing transport systems
 * Usage of other existing systems for transport and other networking 
 * Peer to Peer networking and other distribution models, usage of other systems as needed.
+https://en.wikipedia.org/wiki/Peer-to-peer
 
 ## People
 * People donating work and resources to created shared projects but also gaining of value.
