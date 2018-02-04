@@ -1,15 +1,23 @@
 # Ideas to think about
 
-* Widely distributed system across partially disconnected multi world network with a state that is not consistent in all places at the same time.
-* Limited bandwidth and connectivity issues require prioritization and value assignment to data operations.
-* Decentralized system with no single point of failure
+## Network
+* Widely distributed system across partially disconnected interplanetary network with a state that is not consistent in all places at the same time.
+* Limited bandwidth (connectivity issues) require prioritization (value assignment or curation) of data operations such as copying, reorganization, caching, compression, encryption.
+* Decentralized system with no single point of failure or central hub.
+
+### Existing transport systems
+* Usage of other existing systems for transport and other networking 
 * Peer to Peer networking and other distribution models, usage of other systems as needed.
+
+## People
 * People donating work and resources to created shared projects but also gaining of value.
 * People sponsoring resources to reach a goal
 * Common well documented rules governing resources
 * People helping out to reach a common goal as they have time
 * Open and share knowledge creates a shared stake
 * Individuals can create own private resources or choose to share them
+
+## Systems
 
 Systems reward users for helping run the network or do something, lets abstract that out and remove the payment system from the base protocol. We can create bots or contracts to handle the payments to run the infrastructure. We will assume that for the beginning people will run a program that provides some utility to them and possibly share some of the costs with others.
 
@@ -45,17 +53,26 @@ Debian uses the keyring that contains the GnuPG keys of Debian Developers. New k
   * [[Trust]]
 Web of trust systems are designed 
 
-
+## License
 * Public Content under creative commons license or compatible
 * Public Database under open knowledge database license or compatible
-* Usage of other existing systems for transport and other networking 
+
+## Privacy
+
 * Privacy respecting to thwart censorship
 * Usage of encrypted identities as opaque addresses
+
+## Responsive
 * Collecting simple feedback from people and also votes
 * Spam and Fraud resistant via exclusion of spammers
 * Rewarding the curation of valuable content
+
 * Take the best from existing systems
 * Higher Quality via review and reward system
+
+## Useful 
 * Multi resource exchange that supports Human Work, Food and Goods, Computing Resources and also Tokens and crypto currencies
 * Development of Human Consciousness, Enhanced Learning and Knowledge Sharing
 * Highly understandable labels that are connected to items which are rewarded
+
+
