@@ -10,6 +10,21 @@
 * Peer to Peer networking and other distribution models, usage of other systems as needed.
 https://en.wikipedia.org/wiki/Peer-to-peer
 
+#### github projects
+* lbry
+https://github.com/lbryio/lbry python 
+* webtorrent
+https://github.com/webtorrent/webtorrent 
+nodejs 
+https://webtorrent.io/
+* ipfs
+https://github.com/ipfs/ipfs
+go js
+https://ipfs.io
+* ZeroNet
+https://github.com/HelloZeroNet/ZeroNet
+https://zeronet.io
+
 ## People
 * People donating work and resources to created shared projects but also gaining of value.
 * People sponsoring resources to reach a goal
