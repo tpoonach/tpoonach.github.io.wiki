@@ -1,0 +1,30 @@
+* Add the public key of each committer to the repo, is one list of resources/account.
+* Sign each commit with gpg, associate the transaction to the account of the committer.
+
+** Review of the transaction by QA person to evaluate the quality of the commit
+** Review of the transaction by Critic to assess the value of the transaction.
+** Review of the transaction by <person> in <role> to <operation> the <attribute> of the transaction.
+** Treat vote as review or statement of value.
+** Verify transaction by checking gpg signatures
+
+* Evaluate the value of person to role, Assign weight to that person's statements.
+** Take resources that assigned to project by person and value them on the ledger.
+
+* Be able to reference external resources in statements and assign them to the repository
+* Store the project ledger in the <database> 
+** The git repository and or git commit history. 
+** The s3 storage
+** The ipfs 
+** Bittorrent
+** Yacy
+** Some other storage system
+
+
+* Count external resources
+** Count external resources like github Pull requests, comments, issues etc and store in the ledger
+** Count external resources like twitter mentions, retweets etc.
+** Create bots that are running in secure environments and have own gpg signature that run trusted (signed) code to perform smart contracts and publish the results. 
+** Allow for someone to claim other unsigned commits using a signed commit (unless there are conflicts)
+
+* Implementation
+** Use s3 api over distributed, git over blockchain, etc. in the end we don't care how the git or the storage is realized we will count the resource usage and cost in the ledger. 
