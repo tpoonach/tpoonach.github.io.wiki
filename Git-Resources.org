@@ -17,6 +17,8 @@
 ** The ipfs 
 ** Bittorrent
 ** Yacy
+** Hippodb https://github.com/unicredit/hippodb
+** Distributed hash tables for indexing data https://en.wikipedia.org/wiki/Distributed_hash_table
 ** Some other storage system
 
 
