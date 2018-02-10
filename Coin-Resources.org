@@ -1,0 +1,10 @@
+*Create information about each coin available.
+**Describe how to interface with them.
+***Provide protocol descriptions
+***Create a generic bug bounty system that can pay out in that coin
+**** Define smart contracts that define the procedure for payout
+**** Allow for QC approval
+**** Allow for bounties to be placed and executed
+*** Define user identities
+**** Allow user to be securely registered with coin exchange
+**** Enable user information to be encrypted that can only be read by the private key of coin provider, message from user to the coin issuer with KYC information.
