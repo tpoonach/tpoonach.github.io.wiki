@@ -1,6 +1,9 @@
 * Add the public key of each committer to the repo, is one list of resources/account.
 * Sign each commit with gpg, associate the transaction to the account of the committer.
-* issue tokens for valid registration of email/identity with project
+* referral : issue tokens
+** valid registration of email/identity with project
+** referral of other user
+**  
 ** Review of the transaction by QA person to evaluate the quality of the commit
 ** Review of the transaction by Critic to assess the value of the transaction.
 ** Review of the transaction by <person> in <role> to <operation> the <attribute> of the transaction.
