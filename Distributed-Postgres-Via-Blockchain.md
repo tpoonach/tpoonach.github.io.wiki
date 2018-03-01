@@ -1,4 +1,4 @@
-#Be able to post database updates via a blockchain
+# Be able to post database updates via a blockchain
 
 * Post data in some form somewhere on the internet
 * Post the information about the update on a blockchain (metadata)
